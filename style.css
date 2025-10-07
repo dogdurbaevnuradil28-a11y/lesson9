@@ -1,0 +1,75 @@
+.stikery {
+    display: flex;
+    gap: 20px;
+}
+
+.stikery div {
+    width: 200px;
+    height: 300px;
+    border: 1px solid black;
+}
+
+.stikery img {
+    width: 100%;
+    height: 80%;
+}
+
+.stikery h2 {
+    text-align: center;
+}
+
+.love-is {
+  display: flex;
+  gap: 15px;
+  border-radius: 0,5px;
+}
+
+.love-is div {
+   width: 250px;
+   height: 345px;
+   border: 1px solid black;
+}
+
+.love-is img {
+   width: 100%;
+   height: 85%;
+} 
+
+.love-is h4 {
+    text-align: start;
+}
+
+
+.clothes {
+    display: flex;
+    gap: 20px;
+}
+
+.card {
+    width: 260px;
+}
+
+.card img {
+    width: 100%;
+}
+
+.card button {
+    padding: 10px 30px;
+    border: none;
+    border-radius: 15px;
+    background-color: #F05E8A;
+    color: white;
+}
+
+.card > div {
+    display: flex;
+    justify-content: space-between;
+}
+
+.card span>span {
+    display: inline-block;
+    height: 15px;
+    width: 15px;
+    border: 1px solid black;
+    border-radius: 50%;
+}
